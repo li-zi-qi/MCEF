@@ -1,7 +1,3 @@
-The source code has been made available.
-
----
-
 ## Experimental Environment
 
 * **CPU**: Intel Core i9-14900HX @ 4.16 GHz
@@ -35,5 +31,3 @@ The source code has been made available.
 * Patch size = 9 × 9
 * Temperature coefficient τ = 0.9
 * Contrastive loss weight λ = 0.5
-
----
